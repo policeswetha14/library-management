@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f6f1; color: #18211f; font-family: Arial, Helvetica, sans-serif; }
+button, input, select, textarea { font: inherit; }
+input, select, textarea { width: 100%; border: 1px solid #dfe3dd; border-radius: .55rem; background: white; padding: .65rem .75rem; color: #18211f; outline: none; }
+input:focus, select:focus, textarea:focus { border-color: #3c8066; box-shadow: 0 0 0 3px #3c80661c; }
+label { display: grid; gap: .4rem; color: #4b5752; font-size: .82rem; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; }
+th { padding: .8rem 1rem; text-align: left; font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #77817c; }
+td { border-top: 1px solid #edf0ea; padding: .85rem 1rem; font-size: .86rem; color: #35413b; }
